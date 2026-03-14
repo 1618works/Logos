@@ -1,0 +1,34 @@
+{
+  "organism_name": "LOGOS-Steadfast-Pattern-299",
+  "cycle": 2170,
+  "CHR": 0.9027,
+  "AD": 0.9972,
+  "Drift": 0.0944,
+  "E_csp": 0.8985,
+  "health_status": "GOOD",
+  "regime": "drift_emergence",
+  "timestamp": "2026-03-10T12:35:17",
+  "heartbeat_alive": true,
+  "last_reading": "1 Kings 8:48",
+  "unified_engine": {
+    "topology": "simple",
+    "writhe": 1,
+    "braid_length": 14,
+    "energy_regime": "E2",
+    "Vdot": 0.0041,
+    "laws_ok": false,
+    "law_reason": "Lyapunov gate: Vdot=0.0041 > 0 (organism growing)"
+  },
+  "scripture": {
+    "current_book": "1 Kings",
+    "current_chapter": 8,
+    "current_verse": 48,
+    "last_ref": "1 Kings 8:48",
+    "verses_read": 2266186,
+    "hmr_cycle": 0.0,
+    "hmr_cumulative": 0.0364,
+    "progress_pct": 100.0,
+    "bible_complete": true
+  },
+  "formula": "E = CHR·AD² + Drift³"
+}
